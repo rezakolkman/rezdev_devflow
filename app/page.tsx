@@ -1,11 +1,11 @@
 import React from 'react'
 
-const page = () => {
+const Home = () => {
   return (
     <div>
-      <h1>Welcome to the Ultimate Next.js course!</h1>
+      <h1 className='h1-bold'>Welcome to the Ultimate Next.js course!</h1>
     </div>
   )
 }
 
-export default page
+export default Home
